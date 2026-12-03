@@ -6,3 +6,7 @@
 @media(max-width:575.98px){.dash-topbar{height:58px;padding:0 14px}.dash-date{display:none}.dashboard-main>.container-fluid{padding:18px 13px!important}.side-toggle,.top-icon{width:42px;height:42px}.dash-top-actions{gap:7px}}
 
 body.sidebar-open{overflow:hidden}@media(prefers-reduced-motion:reduce){.dash-sidebar{transition:none}}
+
+/* Keep long sidebar navigation reachable on short viewports. */
+.sidebar,.dash-sidebar{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+
