@@ -9,3 +9,5 @@ Three standalone dashboard concepts based on the Vault reference project. Each f
 - **03 — Current** (`03-current/`): deep navy and vivid cyan, blue trading-desk identity, strong data hierarchy and luminous chart accents.
 
 Every page links within its own folder. The values are static sample data, matching the reference portfolio scope.
+
+System.Collections.Hashtable.line

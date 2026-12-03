@@ -13,3 +13,5 @@ Three independent dashboard themes with a shared plan-neutral feature set. Open 
 Overview, members, member profile, network genealogy, commissions, payouts, plans, plan builder, ranks, products, reports, settings, login, and registration.
 
 The plan builder includes configurable inputs for Matrix width/depth, Level depth/rates, Binary pairing/matching volume/carry-forward, and common direct referral and payout settings. The genealogy page switches between sample Matrix, Level, and Binary tree views. Member records, amounts, ranks, and payout statuses are illustrative. Connect these screens to your own member, qualification, commission calculation, and payment services before using real account data.
+
+System.Collections.Hashtable.line

@@ -13,3 +13,5 @@ Overview, products, add/edit product, orders, order detail, customers, customer 
 - **03 Vector** (`03-vector/`): dark slate, electric blue, and compact operations-console styling.
 
 Each folder is self-contained. Its navigation and page links stay inside that folder; values and records are sample data.
+
+System.Collections.Hashtable.line
