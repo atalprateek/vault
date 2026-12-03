@@ -9,4 +9,5 @@ body.sidebar-open{overflow:hidden}@media(prefers-reduced-motion:reduce){.dash-si
 
 /* Keep long sidebar navigation reachable on short viewports. */
 .sidebar,.dash-sidebar{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.dash-sidebar{scrollbar-color:#8dbb4b #0c100d}.dash-sidebar::-webkit-scrollbar{width:8px}.dash-sidebar::-webkit-scrollbar-track{background:#0c100d}.dash-sidebar::-webkit-scrollbar-thumb{background:#52683a;border:2px solid #0c100d;border-radius:8px}.dash-sidebar::-webkit-scrollbar-thumb:hover{background:var(--accent)}
 

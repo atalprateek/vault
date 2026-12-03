@@ -7,4 +7,5 @@
 
 /* Keep long sidebar navigation reachable on short viewports. */
 .sidebar,.dash-sidebar{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.sidebar{scrollbar-color:#397eaa #09111a}.sidebar::-webkit-scrollbar{width:8px}.sidebar::-webkit-scrollbar-track{background:#09111a}.sidebar::-webkit-scrollbar-thumb{background:#29465d;border:2px solid #09111a;border-radius:8px}.sidebar::-webkit-scrollbar-thumb:hover{background:var(--accent)}
 
